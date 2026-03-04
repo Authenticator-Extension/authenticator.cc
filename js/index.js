@@ -16,12 +16,12 @@ function setButtons() {
         case "Firefox":
             link0.href ="https://addons.mozilla.org/en-US/firefox/addon/auth-helper?src=external-website";
             link1.innerText = "Add to Chrome";
-            link1.href = "https://chrome.google.com/webstore/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai";
+            link1.href = "https://chromewebstore.google.com/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai";
             break;
         case "Edge":
             link0.href = "https://www.microsoft.com/store/apps/9P0FD39WFFMK";
             link1.innerText = "Add to Chrome";
-            link1.href = "https://chrome.google.com/webstore/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai";
+            link1.href = "https://chromewebstore.google.com/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai";
             link2.innerText = "Add to Firefox";
             link2.href = "https://addons.mozilla.org/en-US/firefox/addon/auth-helper?src=external-website";
             break;
@@ -29,7 +29,7 @@ function setButtons() {
             link0.innerText = "Add to Edge";
             link0.href = "https://microsoftedge.microsoft.com/addons/detail/ocglkepbibnalbgmbachknglpdipeoio";
             link1.innerText = "Add to Chrome";
-            link1.href = "https://chrome.google.com/webstore/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai";
+            link1.href = "https://chromewebstore.google.com/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai";
             link2.innerText = "Add to Firefox";
             link2.href = "https://addons.mozilla.org/en-US/firefox/addon/auth-helper?src=external-website";
             break;

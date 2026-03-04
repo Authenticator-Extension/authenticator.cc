@@ -9,7 +9,7 @@ This guide explains how to export backups from Authenticator Extension and impor
 
 ## Prerequisites
 
-Install Authenticator Extension ([Chrome](https://chrome.google.com/webstore/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai), [Firefox](https://addons.mozilla.org/en-US/firefox/addon/auth-helper/), [Edge](https://microsoftedge.microsoft.com/addons/detail/ocglkepbibnalbgmbachknglpdipeoio))
+Install Authenticator Extension ([Chrome](https://chromewebstore.google.com/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai), [Firefox](https://addons.mozilla.org/en-US/firefox/addon/auth-helper/), [Edge](https://microsoftedge.microsoft.com/addons/detail/ocglkepbibnalbgmbachknglpdipeoio))
 
 When you first install Authenticator Extension in Chrome, you should pin its icon to the toolbar.
 
